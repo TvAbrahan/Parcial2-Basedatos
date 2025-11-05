@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bases de Datos NoSQL</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <h1>Bases de Datos NoSQL</h1>
+            <div class="nav">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="tipos.html">Tipos</a></li>
+                        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+                        <li><a href="acercade.html">Creador</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+       </header>
+
+<main>
+
+    <div class="inicio">
+        <div class="texto-inicio">
+        <h2>El mundo de las bases de datos <abbr title="No Relacionales">NoSQL</abbr> las veras aqui!</h2>
+        <p>"Explora guías, compara modelos y aprende a construir sistemas que nunca fallen."</p>
+        <a href="#contenido" class="boton">Explora mas de ellas</a>
+        </div>
+            <div class="imagen-inicio">
+                <img src="img/NOsql.jpg">
+            </div>
+        </div>
+
+
+     <div class="tipos">
+        <h2 class="titulo-contenido">Tipos de bases de datos NoSQL</h2>
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <img src="img/mongodb.png" >
+                <h3>Documentos</h3>
+                <p>MongoDB, Couchbase</p>
+                <a href="tipos.html#documentos" class="boton">Aprende mas</a>
+            </div>
+            <div class="tarjeta">
+                <img src="img/bigQuerry.webp">
+                <h3>Columnares</h3>
+                <p>BigQuerry, Amazon Redshift, etc.</p>
+                <a href="tipos.html#columnares" class="boton">Aprende más</a>
+          </div>
+             <div class="tarjeta">
+                <img src="img/dynamodb.png">
+                <h3>Clave-Valor</h3>
+                <p>DynamoDB, CouchDB</p>
+                <a href="tipos.html#clave-valor" class="boton">Aprende más</a>
+            </div>
+            <div class="tarjeta">
+                <img src="img/neo.png">
+                <h3>Grafos</h3>
+                <p>Neo4j, Amazon Neptune</p>
+                <a href="tipos.html#grafos" class="boton">Aprende más</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="contenido">
+    <div class="contenido">
+        <h2 class="titulo-contenido">Que son las Bases de Datos NoSQL?</h2>
+        <div class="contenido-investigacion">
+            <div class="investigacion">
+                <h3>Surgimiento</h3>
+                <p>El término NoSQL (que significa "Not Only SQL" o "No Solo SQL") no se refiere a un único tipo de base de datos, 
+                    sino a una clase de sistemas de gestión de bases de datos que se alejan del modelo relacional tradicional (SQL). 
+                    <br>
+                    Su surgimiento no fue un capricho tecnológico, sino una respuesta directa a las limitaciones que enfrentaban las bases de datos relacionales tradicionales 
+                    (como MySQL u Oracle) ante el crecimiento exponencial de los datos, los usuarios y la necesidad de agilidad en el desarrollo.
+                </p>
+            </div>
+            <div class="investigacion">
+                <h3>Definición</h3>
+                <p>Una Base de Datos NoSQL es un sistema de almacenamiento y gestión de información que utiliza modelos de datos diferentes a las tablas relacionales. 
+                    Estos modelos están diseñados para cumplir con requisitos específicos que el modelo relacional no maneja de manera eficiente.
+                </p>
+            </div>
+            <div class="investigacion">
+                <h3>Caracteristicas</h3>
+                <ul>
+                    <li>Esquema Flexible (Schema-less)</li>
+                    <p>A diferencia de SQL, donde se debe definir el esquema de la tabla de antemano, NoSQL permite que los datos se almacenen sin una estructura rígida.
+                         Un documento o registro puede tener campos diferentes a otro de la misma colección, lo cual es ideal para datos semiestructurados o no estructurados (como JSON, datos de sensores, publicaciones de redes sociales).
+                    </p>
+                    <li>Escalabilidad Horizontal</li>
+                    <p>Este es el punto de inflexión. En lugar de escalar verticalmente (comprar un servidor más potente y caro, lo que tiene un límite), las bases de datos NoSQL escalan horizontalmente (añadir más servidores básicos a un cluster). 
+                        Esto permite manejar enormes volúmenes de tráfico y datos de forma rentable.
+                    </p>
+                    <li>Diseño Distribuido y Alta Disponibilidad</li>
+                    <p>Los sistemas NoSQL están diseñados para distribuir los datos entre múltiples nodos o servidores. Esto no solo mejora el rendimiento sino que asegura la alta disponibilidad y tolerancia a fallos: 
+                        si un nodo falla, el sistema sigue funcionando con los datos de otro nodo replicado.
+                    </p>
+                </ul>
+                
+            </div>
+        </div>
+     </div>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy;2025 Abrahan Tuñon | Parcial 2 Software V </p>
+</footer>
+    
+</body>
+</html>
