@@ -1,0 +1,597 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(234, 243, 255);
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+header{
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px 0;
+
+}
+
+main{
+    padding: 5px;
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.header h1{
+    text-align: left;
+    padding-left: 30px;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1d3c82;
+    padding: 10px 30px;
+    color: white;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+   
+}
+
+.nav li{
+    margin: 0;
+}
+
+.nav a{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: block;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 8px 12px;
+    margin: 0 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    position: relative;
+    color: white;
+    border-radius: 8px;
+}
+
+
+.nav a:hover{
+    color: #2563eb;
+}
+
+.nav a:hover::after{
+  width: 75px;
+}
+
+/*todo el contenido*/
+
+.inicio{
+      background-image: linear-gradient(0deg,rgba(0,0,0,0.5),rgba(0,0,0,0.5)
+    ),url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f5f8fc;
+    border-radius: 12px;
+    padding: 60px 80px;
+    margin: 40px auto;
+    max-width: 1100px;
+    gap: 40px;
+}
+
+
+
+.texto-inicio{
+    flex: 1;
+    color:#1e3a8a ;
+}
+
+.texto-inicio h2{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.texto-inicio p{
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.imagen-inicio{
+    flex: 1;
+    text-align: right;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2)
+}
+
+.imagen-inicio img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+h2{
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.tipos h2{
+    text-align: center;
+}
+
+.boton{
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.boton:hover{
+    background-color: #1d4ed8;
+}
+
+.tarjetas{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.tarjeta img{
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.tarjeta{
+    width: 220px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.contenido{
+  
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.contenido h3{
+    color: white;
+    font-size: 1.4rem;
+    
+}
+
+
+.titulo-contenido{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.investigacion{
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #1d4ed8;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #1d4ed8;
+}
+
+.investigacion:first-child{
+     background-image: linear-gradient(0deg, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../img/historia.jpg");
+}
+
+.investigacion:nth-child(2){
+    background-image: linear-gradient(0deg, rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../img/What-is-NoSQL-01.webp");
+    background-size: cover;
+}
+
+.investigacion:last-child{
+    background-image: linear-gradient(0deg,rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../img/fondo-con.webp");
+}
+
+.investigacion ul{
+    padding: 25px;
+}
+
+.investigacion li{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+
+/* estilos de tipos.html*/
+
+#tipos .contenedor {
+    background: #f4f7fb;
+    padding: 50px 0;
+    font-family: 'Poppins', sans-serif;
+    color: #1e293b;
+}
+
+#tipos .contenido {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px 50px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    border-left: 6px solid #2563eb;
+    transition: all 0.3s ease;
+}
+
+#tipos .contenido:hover {
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.2);
+}
+
+#tipos h2 {
+    font-size: 2rem;
+    text-align: center;
+    color: #1d4ed8;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#tipos h3{
+    color: black;
+}
+
+
+
+#tipos .contenido p {
+    margin-bottom: 18px;
+    text-align: justify;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+#tipos .centrar-imagen {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#tipos .centrar-imagen img {
+    max-width: 90%;
+    border-radius: 10px;
+    border: 3px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+#tipos .centrar-imagen img:hover {
+    transform: scale(1.03);
+}
+
+#tipos .galeria-imagenes table {
+    margin: 0 auto;
+}
+
+#tipos .galeria-imagenes img {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+#tipos .galeria-imagenes img:hover {
+    transform: scale(1.03);
+}
+
+#tipos #documentos .contenido {
+     border-left-color: #3b82f6; 
+    }
+
+#tipos #columnares .contenido { 
+    border-left-color: #10b981; 
+}
+
+#tipos #clave-valor .contenido {
+     border-left-color: #ef4444; 
+    }
+
+#tipos #grafos .contenido { 
+    border-left-color: #8b5cf6; 
+}
+
+
+
+
+/* estilos Aplicaciones.html*/
+#tipos #imagen-fondo{
+    color: white;
+    background-position: center;
+    background-size: cover;
+}
+
+
+#imagen-fondo:nth-child(2){
+    background-image: linear-gradient(0deg,rgba(0,0,0,.3), rgba(0,0,0,.3)), url(../img/twitter.webp);
+}
+
+#imagen-fondo:nth-child(3){
+    background-image: linear-gradient(0deg,rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(../img/tiendas.jpg);
+}
+
+#imagen-fondo:nth-child(4){
+     background-image: linear-gradient(0deg,rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url(../img/big-data.png);
+}
+
+#imagen-fondo:nth-child(5){
+     background-image: linear-gradient(0deg,rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(../img/netflix.jpg);
+}
+#imagen-fondo:nth-child(6){
+     background-image: linear-gradient(0deg,rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(../img/internet-de-las-cosas.jpg);
+}
+
+#imagen-fondo:nth-child(7){
+     background-image: linear-gradient(0deg,rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(../img/wukong.jpg);
+}
+
+#imagen-fondo:nth-child(8){
+     background-image: linear-gradient(0deg,rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(../img/Mobile.webp);
+}
+
+#imagen-fondo:hover{
+    transform: scale(1.03);
+}
+
+#imagen-fondo h3{
+    color: #f5f8fc
+}
+
+
+
+/*Estilos de Acercade.html*/
+#acercade{
+    background: #f9fafb;
+    padding: 60px 0;
+}
+
+.acerca-contenedor{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100;
+    margin: 0 auto;
+    gap: 40px;
+    padding: 20px 40px;
+}
+
+.acerca-texto{
+    flex: 1;
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.acerca-texto h2{
+    font-size: 1.2rem;
+    color: #1d4ed8;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.acerca-texto p{
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.acerca-imagen{
+    flex: 0 0 220px;
+    text-align: center;
+
+}
+
+.acerca-imagen img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: contain;
+    border: 5px solid #1d4ed8;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+.acerca-imagen img:hover{
+    transform: scale(1.04);
+}
+
+
+
+/*lo del final*/
+footer{
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 10px 0;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .header h1 {
+    font-size: 1.5rem;
+    padding-left: 0;
+    margin-bottom: 10px;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+  }
+
+  .nav a {
+    display: block;
+    padding: 10px;
+    margin: 4px 0;
+    font-size: 0.95rem;
+  }
+
+
+  .inicio {
+    flex-direction: column;
+    padding: 40px 20px;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .texto-inicio h2 {
+    font-size: 1.6rem;
+  }
+
+  .texto-inicio p {
+    font-size: 0.95rem;
+  }
+
+  .imagen-inicio {
+    text-align: center;
+  }
+
+  .imagen-inicio img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+ 
+  .tarjetas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta {
+    width: 90%;
+    max-width: 300px;
+  }
+
+
+  #tipos .contenido {
+    padding: 25px;
+    width: 95%;
+  }
+
+  #tipos h2 {
+    font-size: 1.5rem;
+  }
+
+  #tipos .contenido p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+ 
+  .investigacion {
+    padding: 15px;
+    font-size: 0.9rem;
+  }
+
+  .investigacion h3 {
+    font-size: 1.2rem;
+  }
+
+
+  .acerca-contenedor {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 25px;
+  }
+
+  .acerca-texto h2 {
+    font-size: 1.1rem;
+  }
+
+  .acerca-texto p {
+    font-size: 0.95rem;
+    text-align: justify;
+  }
+
+  .acerca-imagen img {
+    width: 150px;
+    height: 150px;
+  }
+
+ 
+  #tipos .galeria-imagenes table {
+    width: 100%;
+    border-collapse: collapse;
+    display: block; 
+  }
+
+  #tipos .galeria-imagenes tr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #tipos .galeria-imagenes td {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+  }
+
+  #tipos .galeria-imagenes img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+
+  footer {
+    font-size: 0.9rem;
+    padding: 12px 0;
+  }
+}
