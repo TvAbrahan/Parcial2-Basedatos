@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de BD NoSQL</title>
+    <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <h1>Bases de Datos NoSQL</h1>
+            <div class="nav">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="tipos.html">Tipos</a></li>
+                        <li><a href="aplicaciones.html">Aplicaciones</a></li>
+                        <li><a href="acercade.html">Creador</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+       </header>
+
+    <main id="tipos">
+        <div class="contenedor">
+        <div id="documentos">
+            <div class="contenido">
+                <h2 class="titulo-contenido">Modelos de datos NoSQL principales</h2>
+                <p>NoSQL es un paraguas que cubre diversas tecnologías, cada una con un modelo de datos único optimizado para un tipo específico de carga de trabajo. 
+                    Elegir el modelo correcto es clave para el éxito de una aplicación.
+                </p>
+                <div class="documentos">
+                    <h2>Que son los Almacenes de Documentos?</h2>
+                    <div class="centrar-imagen">
+                        <img src="img/documentos.png">
+                    </div>
+                    <p>Almacenan los datos en documentos autocontenidos, 
+                        que son estructuras de datos semiestructuradas, normalmente en formato JSON (JavaScript Object Notation), BSON o XML.
+                        <br>
+                        Cada documento es similar a un objeto de programación y puede tener una estructura diferente al documento vecino. 
+                        Los documentos se agrupan en colecciones, que son el equivalente flexible de las tablas en SQL.
+                    </p>
+                    <h3>Fortaleza:</h3>
+                    <ul>
+                        <li>Flexibilidad de Esquema</li>
+                        <p>ideal para la evolución rápida de productos, excelente alineación con la programación orientada a objetos (POO), 
+                            y la capacidad de almacenar datos relacionados en un solo lugar (menos JOINs).</p>
+                    </ul>
+                    <h3 class="textos">Ejemplos de bases de datos de documentos</h3>
+                    <div class="galeria-imagenes">
+                    <table>
+					    <tr>
+						    <td><img src="img/couchdb.webp" alt="CouchDB" height="250px" width="450px"></td>
+						    <td><img src="img/Amazon-document.png" alt="Amazon Document" height="250px" width="450px"></td>
+					    </tr>
+				    </table>
+                    </div>
+
+                    <h3>Ventajas</h3>
+                    <ol >
+                        <li>Flexibilidad de datos</li>
+                        <li>Escalabilidad fácil</li>
+                        <li>Ideal para aplicaciones web modernas (JavaScript, Node.js, etc.)</li>
+                        <li>Almacena datos jerárquicos de forma natural</li>
+                    </ol>
+
+                    <h3 class="textos">Desventajas</h3>
+                    <ol>
+                        <li>No son ideales para relaciones complejas entre datos (como las de SQL).</li>
+                        <li>Puede ser más difícil asegurar la integridad de los datos.</li>
+                        <li>Las transacciones multi-documento son más limitadas (aunque MongoDB las soporta parcialmente).</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div id="columnares">
+            <div class="contenido">
+                <h2>Columnares</h2>
+                <div class="centrar-imagen">
+                <img src="img/Bases-de-datos-columnares-.png" >
+                </div>
+                <p>Una base de datos NoSQL columnar (o orientada a columnas) almacena los datos por columnas en lugar de filas.
+                    Esto significa que los valores de una misma columna se guardan juntos en disco, no por cada registro completo, 
+                    como sucede en las bases relacionales tradicionales.
+                    <br>
+                    Permiten un número casi ilimitado de columnas, y estas columnas pueden variar de una fila a otra dentro de la misma "tabla". 
+                    Los datos están particionados para facilitar la escalabilidad horizontal.
+                    <br>
+                    se puede ultizar si necesitas manejar Big Data con alta tasa de ingesta (ej: IoT).
+                </p>
+                <p>
+                    Las familias de columnas residen en un espacio de claves. Cada espacio de claves contiene un almacén de datos NoSQL completo y tiene una función o importancia similar a la que tiene un esquema para una base de datos relacional. 
+                    Pero los almacenes de datos NoSQL no tienen una estructura establecida, por lo que los espacios de claves representan una base de datos sin esquema que contiene el diseño de un almacén de datos y su propio conjunto de atributos.
+                </p>
+                <h3>Ventajas</h3>
+                <ul >
+                    <li>Escalabilidad</li>
+                    <p>La principal ventaja de una base de datos columnar es su capacidad para gestionar grandes volúmenes de datos. Dependiendo de su tamaño, puede abarcar cientos de máquinas diferentes. Las bases de datos columnares admiten el procesamiento paralelo masivo , 
+                        empleando múltiples procesadores para realizar simultáneamente el mismo conjunto de cálculos.
+                    </p>
+                    <li>Compresión</li>
+                    <p>Comprimir grandes cantidades de datos ahorra espacio de almacenamiento.</p>
+                    <li>Muy Agil</li>
+                    <p>El tiempo de carga es mínimo y las bases de datos columnares ejecutan las consultas rápidamente, 
+                        lo que las hace prácticas para el análisis de grandes datos.
+                    </p>
+                </ul>
+                    <h3>Desventajas</h3>
+                    <ul >
+                        <li>Procesamiento de transacciones en línea</li>
+                        <p>Las bases de datos columnares no son tan eficientes para el procesamiento de transacciones en línea como para el procesamiento analítico en línea (OLAP). Pueden analizar las transacciones, 
+                            pero tienen dificultades para actualizarlas. Una estrategia común consiste en que la base de datos columnar almacene los datos necesarios para el análisis de negocio y que una base de datos relacional almacene los datos en segundo plano.
+                        </p>
+                        <li>Carga incremental de datos</li>
+                        <p>Las bases de datos columnares pueden recuperar rápidamente los datos para su análisis, incluso al procesar consultas complejas. Si bien la carga incremental de datos no es imposible, 
+                            las bases de datos columnares no la realizan de la manera más eficiente. Deben escanear las columnas para identificar las filas correctas y luego realizar otro escaneo para localizar los datos modificados que requieren sobrescritura.
+                        </p>
+                        <li>Consultas específicas por fila.</li>
+                        <p>
+                            Las desventajas de las bases de datos columnares se reducen a un mismo problema: usar el tipo de base de datos adecuado para cada propósito. Las consultas específicas por fila implican un paso adicional: escanear las columnas para identificar las filas y localizar los datos que se van a recuperar. 
+                            Acceder a registros individuales dispersos en varias columnas lleva más tiempo que acceder a registros agrupados en una sola columna. 
+                        </p>
+                    </ul>
+            </div>
+        </div>
+
+        <div id="clave-valor">
+            <div class="contenido">
+                    <h2>Clave Valor</h2>
+                    <div class="centrar-imagen">
+                        <img src="img/clavevalor.jpg" >
+                    </div>
+                
+                <p>
+                     Estas utilizan un modelo simple de almacenamiento de datos. Son conocidas por su gran funcionalidad. 
+                     Gozan del aprecio de los desarrolladores y programadores gracias a sus características de alta eficacia en ejecución de lectura y escritura de datos.
+                     <br>
+                     Estos almacenes son muy flexibles, rápidos y escalables, ideales para casos de uso como el almacenamiento en caché, 
+                     la gestión de sesiones de usuario y las listas de recomendaciones de productos. 
+                </p>
+
+                <h3>Características</h3>
+                <p><strong>Estructura simple:</strong> Almacena datos en pares, como una clave (un identificador único) y un valor (los datos asociados), 
+                    similar a un diccionario.
+                    <br>
+                    <strong>Sin esquema:</strong> A diferencia de las bases de datos relacionales, 
+                    no requieren un esquema predefinido, lo que permite almacenar valores de distintos tipos de datos (cadenas, números, objetos JSON, etc.) de forma flexible.
+                </p>
+                <p><strong>Alta velocidad y rendimiento:</strong> Optimizadas para operaciones de lectura y escritura rápidas, especialmente para recuperar datos utilizando su clave única.</p>
+                <h3>Ventajas</h3>
+                <p>Las bases de datos clave valor almacenan los datos en diccionarios. Esto nos garantiza tener la información, sin importar su peso, en una clasificación funcional que podemos recuperar y usar en cualquier momento.
+                     La velocidad y escalabilidad que ofrecen son de los puntos más fuertes de estas bases.
+                    </p>
+                    <h3>Desventajas</h3>
+                    <p>
+                        Estas bases de datos son muy importantes y funcionales, pero tienen sus puntos flojos. Comparte con el resto de las NoSQL la debilidad de no tener estándares en el manejo de datos. En ocasiones los lenguajes de consultas son básicos, impidiendo realizar trabajos de profundidad. Algunos gestores carecen de herramientas avanzadas para su uso y configuración personalizada. 
+                        Adicionalmente las consultas y el ordenamiento de la información pueden ser realizados solo partiendo de la clave primaria.
+                    </p>
+               
+            </div>
+        </div>
+
+        <div id="grafos">
+            <div class="contenido">
+                <h2>Grafos</h2>
+                <div class="centrar-imagen">
+                    <img src="img/image1.png">
+                </div>
+                <p>
+                    Las bases de datos de grafos son un tipo de sistema NoSQL diseñado para almacenar, representar y consultar relaciones complejas entre datos.
+                    A diferencia de los modelos tradicionales que usan tablas o documentos, las bases de datos de grafos se basan en nodos (entidades) y aristas o relaciones (conexiones entre entidades).
+                    Este enfoque resulta ideal cuando lo más importante no es solo el dato en sí, sino cómo se conecta con otros datos.
+                </p>
+                <p>
+                    Una base de datos de grafos representa la información como una red de relaciones.
+                    Cada nodo puede representar una persona, producto, ubicación o evento, mientras que cada arista describe la relación entre ellos, como “amigo de”, “compró”, “visitó”, “sigue a”, etc.
+                    Por ejemplo, en una red social, los nodos serían los usuarios y las relaciones representarían las amistades o seguidores.
+                    Esto hace que las consultas sobre conexiones, rutas o recomendaciones sean mucho más rápidas que en una base de datos relacional.
+                    Ejemplos populares de bases de datos de grafos son: 
+                    Neo4j
+                    ArangoDB
+                    OrientDB
+                    Amazon Neptune      
+                </p>
+                <h3>Características</h3>
+                <p>
+                    Las bases de datos NoSQL de grafos se distinguen por utilizar un modelo basado en nodos y relaciones, 
+                    lo que permite representar de forma natural cómo se conectan los distintos elementos dentro de un sistema. 
+                    Cada nodo almacena información sobre una entidad, mientras que las relaciones describen cómo se vinculan entre sí esos nodos, 
+                    lo que facilita el manejo de estructuras de datos complejas y fuertemente interconectadas.
+                </p>
+                <p>
+                    Estas bases están diseñadas para realizar consultas relacionales de manera muy eficiente, ya que los datos se enlazan directamente sin necesidad de realizar operaciones de unión complicadas,
+                     como ocurre en las bases relacionales. Para esto utilizan lenguajes especializados como Cypher o Gremlin, que permiten recorrer las conexiones de forma más intuitiva y rápida.
+                </p>
+                <p>
+                    Otra característica importante es su flexibilidad de esquema, ya que no requieren una estructura fija. Es posible agregar nuevos tipos de nodos o relaciones sin alterar los datos existentes, 
+                    lo cual resulta útil cuando el modelo evoluciona con el tiempo o se incorporan nuevos tipos de información.
+                </p>
+                <p>
+                    También se destacan por estar orientadas a la conectividad, lo que significa que se enfocan en la forma en que los datos se relacionan y no solo en los datos en sí. Esto las convierte en una excelente opción para analizar jerarquías, redes o rutas entre elementos.
+                </p>
+
+                <h3>Ventajas</h3>
+                    <li>Las bases de datos de grafos ofrecen un rendimiento muy alto cuando se realizan consultas que involucran relaciones entre datos. Esto se debe a que no necesitan usar operaciones de unión complejas, por lo que las búsquedas de conexiones, como las relaciones entre usuarios en una red social, se ejecutan de forma mucho más rápida.
+                    Además, su modelo de nodos y relaciones permite representar redes de una manera natural e intuitiva, facilitando el trabajo con estructuras como mapas, rutas o redes sociales.
+                    </li>
+                    <li>También son muy flexibles, ya que permiten agregar nuevos tipos de nodos o relaciones sin modificar toda la estructura de la base de datos, lo que las hace fáciles de adaptar a los cambios.
+                    </li>
+                    <li>Otro aspecto importante es que facilitan el análisis de conexiones y patrones ocultos dentro de grandes volúmenes de datos, lo cual resulta útil en áreas como detección de fraudes o sistemas de recomendación.
+                    Por último, gracias a su diseño, pueden realizar consultas en tiempo real y responder rápidamente incluso cuando se manejan millones de conexiones entre nodos.
+                </li>
+           
+                <h3>Desventajas</h3>
+                <p>
+                    A pesar de sus beneficios, las bases de datos de grafos presentan algunas limitaciones. Una de ellas es su curva de aprendizaje, ya que requieren comprender a fondo el modelo de grafos y los lenguajes de consulta específicos,
+                     lo cual puede ser un desafío para quienes están acostumbrados a las bases de datos relacionales.
+                </p>
+                <p>
+                    Tampoco son la mejor opción para todos los tipos de datos, especialmente cuando la información no depende de muchas relaciones, pues en esos casos un modelo de documentos o columnas puede ser más eficiente.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+
+
+
+    <footer>
+    <p>&copy;2025 Abrahan Tuñon | Parcial 2 Software V </p>
+</footer>
+
+</body>
+</html>
